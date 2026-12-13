@@ -1,18 +1,673 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./assets/css/style.css">
-    <title>Project</title>
-</head>
+        <meta name="theme-color" content="#f5f2ec" />
+        <meta
+            name="description"
+            content="Learn how to create CSS badges, inline labels, and pill-shaped elements."
+        />
 
-<body>
-    start
+        <title>School 021 — Badges & Inline Labels</title>
 
-    <script src="./assets/js/main.js"></script>
-</body>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+            rel="stylesheet"
+        />
 
+        <link rel="stylesheet" href="./assets/css/style.css" />
+    </head>
+
+    <body>
+        <!-- Background decoration -->
+        <div class="page-background" aria-hidden="true">
+            <div class="background-orb orb-one"></div>
+            <div class="background-orb orb-two"></div>
+            <div class="background-grid"></div>
+        </div>
+
+        <!-- Header -->
+        <header class="site-header">
+            <a href="#" class="brand" aria-label="School home">
+                <span class="brand-mark">S.</span>
+                <span class="brand-name">SCHOOL<span>/LAB</span></span>
+            </a>
+
+            <div class="header-center">
+                <span class="header-course">FRONTEND DEVELOPMENT</span>
+                <span class="header-divider"></span>
+                <span class="header-lesson">LESSON 021</span>
+            </div>
+
+            <div class="header-right">
+                <span class="header-status">
+                    <span class="status-dot"></span>
+                    INTERACTIVE LESSON
+                </span>
+            </div>
+        </header>
+
+        <!-- Main layout -->
+        <main class="page-layout">
+            <!-- Lesson navigation -->
+            <aside class="lesson-sidebar" aria-label="Lesson navigation">
+                <div class="sidebar-top">
+                    <span class="sidebar-label">YOUR LEARNING PATH</span>
+                    <span class="sidebar-progress">021 / 1000</span>
+                </div>
+
+                <div class="sidebar-progress-track">
+                    <span class="sidebar-progress-fill"></span>
+                </div>
+
+                <nav class="lesson-nav">
+                    <a href="#introduction" class="nav-link active">
+                        <span class="nav-number">01</span>
+                        <span>Introduction</span>
+                    </a>
+
+                    <a href="#basic-badges" class="nav-link">
+                        <span class="nav-number">02</span>
+                        <span>Basic badges</span>
+                    </a>
+
+                    <a href="#inline-labels" class="nav-link">
+                        <span class="nav-number">03</span>
+                        <span>Inline labels</span>
+                    </a>
+
+                    <a href="#pill-shapes" class="nav-link">
+                        <span class="nav-number">04</span>
+                        <span>Pill shapes</span>
+                    </a>
+
+                    <a href="#playground" class="nav-link">
+                        <span class="nav-number">05</span>
+                        <span>Live playground</span>
+                    </a>
+
+                    <a href="#takeaways" class="nav-link">
+                        <span class="nav-number">06</span>
+                        <span>Key takeaways</span>
+                    </a>
+                </nav>
+
+                <div class="sidebar-note">
+                    <span class="note-icon">✳</span>
+                    <p>
+                        Small details make a big difference. Keep experimenting.
+                    </p>
+                </div>
+
+                <div class="sidebar-bottom">
+                    <span class="sidebar-bottom-label">PREVIOUS LESSON</span>
+                    <a href="#" class="previous-lesson">
+                        <span>020</span>
+                        CSS Outline
+                        <span class="previous-arrow">↗</span>
+                    </a>
+                </div>
+            </aside>
+
+            <!-- Lesson content -->
+            <div class="lesson-content">
+                <!-- Introduction -->
+                <section class="lesson-section intro-section" id="introduction">
+                    <div class="intro-topline">
+                        <span class="section-kicker">
+                            <span class="kicker-line"></span>
+                            CSS FOUNDATIONS / 021
+                        </span>
+                        <span class="intro-date">LEARNING BY BUILDING</span>
+                    </div>
+
+                    <div class="intro-grid">
+                        <div class="intro-copy">
+                            <h1>
+                                Small elements.
+                                <span>Strong identity.</span>
+                            </h1>
+
+                            <p class="intro-description">
+                                Learn how to create badges, inline labels, and
+                                pill-shaped elements using simple CSS. Give
+                                information a visual identity without
+                                overwhelming your interface.
+                            </p>
+
+                            <div class="intro-tags">
+                                <span class="intro-tag">CSS</span>
+                                <span class="intro-tag">BADGES</span>
+                                <span class="intro-tag">UI COMPONENTS</span>
+                            </div>
+
+                            <a href="#basic-badges" class="intro-button">
+                                Start learning
+                                <span aria-hidden="true">↘</span>
+                            </a>
+                        </div>
+
+                        <div
+                            class="intro-art"
+                            aria-label="Badge design examples"
+                        >
+                            <div class="art-label">COMPONENT STUDY / 021</div>
+
+                            <div class="art-decoration decoration-one"></div>
+                            <div class="art-decoration decoration-two"></div>
+
+                            <div class="art-badge art-badge-new">NEW</div>
+
+                            <div class="art-badge art-badge-featured">
+                                <span class="featured-dot"></span>
+                                FEATURED
+                            </div>
+
+                            <div class="art-badge art-badge-pro">
+                                PRO MEMBER
+                            </div>
+
+                            <div class="art-pill">
+                                <span class="pill-icon">✳</span>
+                                DESIGN SYSTEM
+                            </div>
+
+                            <span class="art-coordinate coordinate-one">
+                                A / 01
+                            </span>
+
+                            <span class="art-coordinate coordinate-two">
+                                CSS / UI
+                            </span>
+
+                            <div class="art-caption">
+                                <span>BADGE COLLECTION</span>
+                                <span>2026 — 2027</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="intro-meta">
+                        <div class="meta-item">
+                            <span class="meta-number">01</span>
+                            <span class="meta-label">CORE CONCEPTS</span>
+                        </div>
+
+                        <div class="meta-item">
+                            <span class="meta-number">03</span>
+                            <span class="meta-label">DESIGN PATTERNS</span>
+                        </div>
+
+                        <div class="meta-item">
+                            <span class="meta-number">01</span>
+                            <span class="meta-label">INTERACTIVE LAB</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 01: Basic badges -->
+                <section
+                    class="lesson-section content-section"
+                    id="basic-badges"
+                >
+                    <div class="section-heading">
+                        <div class="section-index">01 / THE BASICS</div>
+                        <h2>Basic <span>badges</span></h2>
+                        <p>
+                            A badge is a small visual element used to highlight
+                            a status, category, notification, or short piece of
+                            information.
+                        </p>
+                    </div>
+
+                    <div class="concept-card">
+                        <div class="concept-card-header">
+                            <div>
+                                <span class="card-overline">LIVE EXAMPLES</span>
+                                <h3>A little color, a lot of meaning.</h3>
+                            </div>
+                            <span class="card-counter">01 — 04</span>
+                        </div>
+
+                        <div class="badge-showcase">
+                            <div class="badge-example">
+                                <span class="badge badge-coral">NEW</span>
+                                <span class="example-label">New content</span>
+                            </div>
+
+                            <div class="badge-example">
+                                <span class="badge badge-green">ACTIVE</span>
+                                <span class="example-label">
+                                    Current status
+                                </span>
+                            </div>
+
+                            <div class="badge-example">
+                                <span class="badge badge-blue">POPULAR</span>
+                                <span class="example-label">Popular item</span>
+                            </div>
+
+                            <div class="badge-example">
+                                <span class="badge badge-dark">PRO</span>
+                                <span class="example-label">
+                                    Premium access
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="explanation-grid">
+                        <div class="explanation-copy">
+                            <span class="card-overline">
+                                THE CSS FOUNDATION
+                            </span>
+                            <h3>Build a badge with just a few properties.</h3>
+                            <p>
+                                A background color, text color, padding, and a
+                                border radius are enough to create a simple
+                                badge. You can reuse the same base class and
+                                create different visual variants.
+                            </p>
+                        </div>
+
+                        <div class="code-card">
+                            <div class="code-card-header">
+                                <span>CSS</span>
+                                <span>badge.css</span>
+                            </div>
+
+                            <pre><code>.badge {
+    display: inline-block;
+    padding: 5px 10px;
+    background: #ffe1d8;
+    color: #a93f28;
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 5px;
+}</code></pre>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 02: Inline labels -->
+                <section
+                    class="lesson-section content-section"
+                    id="inline-labels"
+                >
+                    <div class="section-heading">
+                        <div class="section-index">02 / TEXT & CONTEXT</div>
+                        <h2>Inline <span>labels</span></h2>
+                        <p>
+                            Inline labels live alongside regular text. They
+                            provide additional context without taking up a
+                            separate line.
+                        </p>
+                    </div>
+
+                    <div class="inline-demo-card">
+                        <span class="card-overline">
+                            EXAMPLE / PRODUCT LIST
+                        </span>
+
+                        <div class="product-list">
+                            <article class="product-row">
+                                <div class="product-info">
+                                    <span class="product-icon">✳</span>
+                                    <div>
+                                        <h3>Starter plan</h3>
+                                        <p>Everything you need to begin.</p>
+                                    </div>
+                                </div>
+                                <span class="inline-label label-neutral">
+                                    BASIC
+                                </span>
+                            </article>
+
+                            <article class="product-row">
+                                <div class="product-info">
+                                    <span class="product-icon">✦</span>
+                                    <div>
+                                        <h3>Creative plan</h3>
+                                        <p>More tools for your workflow.</p>
+                                    </div>
+                                </div>
+                                <span class="inline-label label-coral">
+                                    POPULAR
+                                </span>
+                            </article>
+
+                            <article class="product-row">
+                                <div class="product-info">
+                                    <span class="product-icon">✧</span>
+                                    <div>
+                                        <h3>Studio plan</h3>
+                                        <p>Advanced features for teams.</p>
+                                    </div>
+                                </div>
+                                <span class="inline-label label-dark">PRO</span>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="tip-card">
+                        <span class="tip-symbol">i</span>
+                        <div>
+                            <strong>Remember the display property</strong>
+                            <p>
+                                An inline element flows with the surrounding
+                                text. An inline-block element also flows inline,
+                                but lets you control its width, height, padding,
+                                and other box properties more predictably.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 03: Pill shapes -->
+                <section
+                    class="lesson-section content-section"
+                    id="pill-shapes"
+                >
+                    <div class="section-heading">
+                        <div class="section-index">03 / SHAPE & RADIUS</div>
+                        <h2>Pill <span>shapes</span></h2>
+                        <p>
+                            Rounded badges are often called pills or chips.
+                            Their soft shape makes them useful for tags,
+                            filters, categories, and compact actions.
+                        </p>
+                    </div>
+
+                    <div class="pill-showcase">
+                        <div class="pill-showcase-header">
+                            <span class="card-overline">SHAPE EXPLORATION</span>
+                            <span class="shape-note">BORDER-RADIUS</span>
+                        </div>
+
+                        <div class="pill-examples">
+                            <div class="pill-example">
+                                <span class="shape-badge shape-square">
+                                    DESIGN
+                                </span>
+                                <span class="shape-caption">4px radius</span>
+                            </div>
+
+                            <div class="pill-example">
+                                <span class="shape-badge shape-rounded">
+                                    DESIGN
+                                </span>
+                                <span class="shape-caption">12px radius</span>
+                            </div>
+
+                            <div class="pill-example">
+                                <span class="shape-badge shape-pill">
+                                    DESIGN
+                                </span>
+                                <span class="shape-caption">999px radius</span>
+                            </div>
+                        </div>
+
+                        <div class="pill-code">
+                            <span class="code-label">THE PILL FORMULA</span>
+                            <code>border-radius: 999px;</code>
+                        </div>
+                    </div>
+
+                    <div class="tag-cloud-card">
+                        <span class="card-overline">REAL UI PATTERNS</span>
+
+                        <div class="tag-cloud">
+                            <span class="tag-chip chip-dark">UI DESIGN</span>
+                            <span class="tag-chip chip-coral">CSS</span>
+                            <span class="tag-chip chip-outline">FRONTEND</span>
+                            <span class="tag-chip chip-blue">ANIMATION</span>
+                            <span class="tag-chip chip-green">BEGINNER</span>
+                            <span class="tag-chip chip-outline">
+                                RESPONSIVE
+                            </span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 04: Playground -->
+                <section class="lesson-section content-section" id="playground">
+                    <div class="section-heading">
+                        <div class="section-index">04 / EXPERIMENT</div>
+                        <h2>Badge <span>playground</span></h2>
+                        <p>
+                            Now create your own badge. Change its text, color,
+                            size, and shape, and see the result immediately.
+                        </p>
+                    </div>
+
+                    <div class="playground">
+                        <div class="playground-controls">
+                            <div class="playground-heading">
+                                <span class="card-overline">CUSTOMIZE</span>
+                                <span class="playground-status">
+                                    <span class="status-dot"></span>
+                                    LIVE PREVIEW
+                                </span>
+                            </div>
+
+                            <div class="control-group">
+                                <label for="badgeText">Badge text</label>
+                                <input
+                                    type="text"
+                                    id="badgeText"
+                                    value="NEW BADGE"
+                                    maxlength="18"
+                                    placeholder="Enter badge text"
+                                />
+                            </div>
+
+                            <div class="control-group">
+                                <span class="control-label">Color theme</span>
+                                <div
+                                    class="color-options"
+                                    role="group"
+                                    aria-label="Badge color"
+                                >
+                                    <button
+                                        class="color-option selected"
+                                        type="button"
+                                        data-color="coral"
+                                        aria-label="Coral"
+                                        aria-pressed="true"
+                                    ></button>
+                                    <button
+                                        class="color-option"
+                                        type="button"
+                                        data-color="blue"
+                                        aria-label="Blue"
+                                        aria-pressed="false"
+                                    ></button>
+                                    <button
+                                        class="color-option"
+                                        type="button"
+                                        data-color="green"
+                                        aria-label="Green"
+                                        aria-pressed="false"
+                                    ></button>
+                                    <button
+                                        class="color-option"
+                                        type="button"
+                                        data-color="dark"
+                                        aria-label="Dark"
+                                        aria-pressed="false"
+                                    ></button>
+                                </div>
+                            </div>
+
+                            <div class="control-group">
+                                <label for="badgeSize">Badge size</label>
+                                <select id="badgeSize">
+                                    <option value="small">Small</option>
+                                    <option value="medium" selected>
+                                        Medium
+                                    </option>
+                                    <option value="large">Large</option>
+                                </select>
+                            </div>
+
+                            <div class="control-group">
+                                <span class="control-label">Badge shape</span>
+                                <div
+                                    class="shape-options"
+                                    role="group"
+                                    aria-label="Badge shape"
+                                >
+                                    <button
+                                        class="shape-option selected"
+                                        type="button"
+                                        data-shape="square"
+                                        aria-pressed="true"
+                                    >
+                                        Square
+                                    </button>
+                                    <button
+                                        class="shape-option"
+                                        type="button"
+                                        data-shape="rounded"
+                                        aria-pressed="false"
+                                    >
+                                        Rounded
+                                    </button>
+                                    <button
+                                        class="shape-option"
+                                        type="button"
+                                        data-shape="pill"
+                                        aria-pressed="false"
+                                    >
+                                        Pill
+                                    </button>
+                                </div>
+                            </div>
+
+                            <button
+                                class="reset-button"
+                                id="resetBadge"
+                                type="button"
+                            >
+                                <span aria-hidden="true">↺</span>
+                                Reset settings
+                            </button>
+                        </div>
+
+                        <div class="playground-preview">
+                            <div class="preview-topline">
+                                <span>PREVIEW WINDOW</span>
+                                <span>CSS / 021</span>
+                            </div>
+
+                            <div class="preview-stage">
+                                <span
+                                    class="preview-badge badge-coral size-medium shape-square"
+                                    id="badgePreview"
+                                >
+                                    NEW BADGE
+                                </span>
+                            </div>
+
+                            <div class="preview-bottomline">
+                                <span>YOUR COMPONENT</span>
+                                <span id="previewShapeLabel">
+                                    SQUARE / MEDIUM
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 05: Takeaways -->
+                <section class="lesson-section content-section" id="takeaways">
+                    <div class="section-heading">
+                        <div class="section-index">05 / RECAP</div>
+                        <h2>What you've <span>learned</span></h2>
+                        <p>
+                            A few simple CSS properties can create a flexible
+                            collection of reusable UI components.
+                        </p>
+                    </div>
+
+                    <div class="takeaways-grid">
+                        <article class="takeaway-card">
+                            <span class="takeaway-number">01</span>
+                            <h3>Basic badges</h3>
+                            <p>
+                                Use background, color, padding, and typography
+                                to create clear visual labels.
+                            </p>
+                            <span class="takeaway-example badge badge-coral">
+                                NEW
+                            </span>
+                        </article>
+
+                        <article class="takeaway-card">
+                            <span class="takeaway-number">02</span>
+                            <h3>Inline labels</h3>
+                            <p>
+                                Use inline or inline-block elements to place
+                                labels naturally beside text.
+                            </p>
+                            <span
+                                class="takeaway-example inline-label label-dark"
+                            >
+                                PRO
+                            </span>
+                        </article>
+
+                        <article class="takeaway-card">
+                            <span class="takeaway-number">03</span>
+                            <h3>Pill shapes</h3>
+                            <p>
+                                Use a large border radius to create soft, fully
+                                rounded badge shapes.
+                            </p>
+                            <span class="takeaway-example tag-chip chip-blue">
+                                PILL SHAPE
+                            </span>
+                        </article>
+                    </div>
+
+                    <div class="lesson-complete">
+                        <div class="complete-copy">
+                            <span class="complete-overline">LESSON 021</span>
+                            <h3>Ready for the next challenge?</h3>
+                            <p>
+                                You now know how to build badges, inline labels,
+                                and pill-shaped components.
+                            </p>
+                        </div>
+
+                        <a href="#introduction" class="complete-button">
+                            Back to top
+                            <span aria-hidden="true">↑</span>
+                        </a>
+                    </div>
+                </section>
+
+                <!-- Footer -->
+                <footer class="lesson-footer">
+                    <a href="#" class="footer-brand">
+                        <span class="brand-mark">S.</span>
+                        <span>SCHOOL/LAB</span>
+                    </a>
+
+                    <span class="footer-center">
+                        KEEP BUILDING. KEEP LEARNING.
+                    </span>
+
+                    <span class="footer-lesson">HTML / CSS / JS — 021</span>
+                </footer>
+            </div>
+        </main>
+
+        <script src="./assets/js/main.js" defer></script>
+    </body>
 </html>
